@@ -2,6 +2,7 @@
 
 
 🚀 Python Full Stack & Data Science Journey
+
 📌 About This Repository
 
 This repository showcases my learning and hands-on projects from the Python Full Stack Development and Data Science course at QSpiders. It reflects my journey of building strong foundations in both software development and data-driven problem solving.
@@ -62,6 +63,7 @@ Continuously improve in software development & AI
 /practice
     /python
     /sql
+    
 🤝 Let's Connect
 
 I am open to opportunities in Software Development, Data Science, and Data Analytics where I can apply my skills and grow further.
