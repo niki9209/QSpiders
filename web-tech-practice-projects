@@ -2,52 +2,65 @@
 
 🚀 About This Repository
 
-This repository contains a collection of 14 frontend development tasks built using HTML, CSS, and JavaScript during my training at QSpiders.
+This repository contains a collection of 14 frontend development tasks built using HTML, CSS, and JavaScript during my training at QSpiders.  
 Each task focuses on strengthening core web development concepts and building a solid foundation in creating interactive and responsive user interfaces.
 
 🛠️ Skills & Technologies Used
 
-💻 Frontend Development
-HTML5 (Semantic Structure)
-CSS3 (Flexbox, Grid, Responsive Design)
-JavaScript (DOM Manipulation, Event Handling)
+💻 Frontend Development  
+- HTML5 (Semantic Structure)  
+- CSS3 (Flexbox, Grid, Responsive Design)  
+- JavaScript (DOM Manipulation, Event Handling)  
 
-⚙️ Core Concepts
-Responsive Web Design
-Form Validation
-Dynamic UI Updates
-User Interaction Handling
-Cross-browser Compatibility
+⚙️ Core Concepts  
+- Responsive Web Design  
+- Form Validation  
+- Dynamic UI Updates  
+- User Interaction Handling  
+- Cross-browser Compatibility  
 
 📌 Featured Tasks
 
-Some of the key tasks included in this repository:
-🖥️ Landing Page Design
-📋 Form Validation System
-🧮 Calculator Application
-📝 To-Do List App
-🖼️ Image Gallery
-📱 Responsive Layout Design
+Some of the key tasks included in this repository:  
+- 🖥️ Landing Page Design  
+- 📋 Form Validation System  
+- 🧮 Calculator Application  
+- 📝 To-Do List App  
+- 🖼️ Image Gallery  
+- 📱 Responsive Layout Design  
 
-🎯 Purpose of This Repository
-To build a strong foundation in frontend development
-To practice real-world UI implementation
-To improve problem-solving and logical thinking
-To gain hands-on experience with JavaScript interactions
+🌟 Recent Project
 
-📈 Learning Outcome
-Through these tasks, I have:
-Developed interactive and responsive web pages
-Improved my understanding of JavaScript logic and DOM
-Learned how to structure and organize frontend projects
-Enhanced my ability to build user-friendly interfaces
+### 💼 Job Tracker Application  
+🔗 Live Demo: https://niki9209.github.io/JobTracker/  
 
-🚀 Future Improvements
-Enhancing UI/UX with modern design
-Making projects fully responsive for all devices
-Deploying projects for live preview
+📌 Features:  
+- Add and manage job applications  
+- Track job status (Applied, Interview, Selected, Rejected)  
+- User-friendly interface  
+- Organized job tracking system  
 
+🛠️ Technologies Used:  
+- HTML  
+- CSS  
 
+🎯 Purpose of This Repository  
 
-Here is my project by using html and css : https://niki9209.github.io/JobTracker/
+- To build a strong foundation in frontend development  
+- To practice real-world UI implementation  
+- To improve problem-solving and logical thinking  
+- To gain hands-on experience with JavaScript interactions  
 
+📈 Learning Outcome  
+
+Through these tasks, I have:  
+- Developed interactive and responsive web pages  
+- Improved my understanding of JavaScript logic and DOM  
+- Learned how to structure and organize frontend projects  
+- Enhanced my ability to build user-friendly interfaces  
+
+🚀 Future Improvements  
+
+- Enhancing UI/UX with modern design  
+- Making projects fully responsive for all devices  
+- Deploying projects for live preview  
