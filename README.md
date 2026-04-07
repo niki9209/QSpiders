@@ -90,7 +90,25 @@ Through these tasks, I have:
 
 - Enhancing UI/UX with modern design  
 - Making projects fully responsive for all devices  
-- Deploying projects for live preview 
+- Deploying projects for live preview
+
+  🌟 Project 2
+  🍦 Meridian Ice Cream Website Clone  
+
+🔗 **Live Demo:** [🚀 View Project](https://github.com/niki9209/ice-cream-brand-clone)
+
+📌 Features:  
+- Attractive landing page design  
+- Product showcase section  
+- Smooth layout with modern UI  
+- Responsive design  
+
+🛠️ Technologies Used:  
+- HTML  
+- CSS  
+
+📖 Description:  
+A frontend clone of the Meridian Ice Cream website focusing on layout design, styling, and responsive user interface to replicate a real-world brand website.
     
 🤝 Let's Connect
 
